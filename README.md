@@ -157,7 +157,7 @@ We also implemented a manufacturer selection action, allowing users to select a 
 
 These features make the dashboard interactive and allow users to analyse data from different perspectives.
 
-## Key Project Findings
+## Findings
 The dashboard provides the following analytical insights:
 1. Overall EV Population: Helps understand the total number of electric vehicles in the dataset.
 2. BEV vs PHEV: Provides a comparison of fully electric and plug-in hybrid vehicles.
@@ -168,7 +168,7 @@ The dashboard provides the following analytical insights:
 7. CAFV Eligibility: Shows the distribution of vehicles across eligibility categories.
 8. Popular Models: Helps identify vehicle models with larger representation.
 
-## Project Conclusion
+## Conclusion
 This project successfully transforms electric vehicle population data into an interactive Tableau dashboard.
 
 By using calculated fields, KPIs, filters, parameters, geographical maps and different chart types, we analysed EV populations across manufacturers, models, states and model years.
