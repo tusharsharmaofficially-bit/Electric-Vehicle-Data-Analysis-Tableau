@@ -179,18 +179,51 @@ Overall, this project demonstrates how Tableau can be used to convert raw data i
 
 ## Final Client Requirements Checklist
 
-All requirements marked DONE
+All client requirements have been implemented successfully.
 
-### Requirement	Implementation Status
-Total Vehicles	✓ DONE
-Average Electric Range	✓ DONE
-Total BEV and Percentage	✓ DONE
-Total PHEV and Percentage	✓ DONE
-Vehicles by Model Year	✓ DONE
-Vehicles by State	✓ DONE
-Top 10 Vehicles by Make	✓ DONE
-Vehicles by CAFV Eligibility	✓ DONE
-Top 10 Vehicles by Model	✓ DONE
+| Requirement | Implementation Status |
+|---|---|
+| Total Vehicles | 🟢 **DONE** |
+| Average Electric Range | 🟢 **DONE** |
+| Total BEV and Percentage | 🟢 **DONE** |
+| Total PHEV and Percentage | 🟢 **DONE** |
+| Vehicles by Model Year | 🟢 **DONE** |
+| Vehicles by State | 🟢 **DONE** |
+| Top 10 Vehicles by Make | 🟢 **DONE** |
+| Vehicles by CAFV Eligibility | 🟢 **DONE** |
+| Top 10 Vehicles by Model | 🟢 **DONE** |
 
 ### Project Outcome: 
 The dashboard successfully presents key insights into Electric Vehicle (EV) population, adoption trends, vehicle types, electric range, geographical distribution, manufacturers, models, and CAFV eligibility. It provides an interactive view of the data, making it easier to explore patterns and understand the EV market.
+
+
+
+
+## Author - Tushar Sharma
+
+Welcome to my portfolio project repository.
+
+This project is part of my Data Analytics portfolio and reflects my passion for transforming raw data into meaningful insights that support informed decision-making. Through my projects, I focus on solving real-world business problems by analyzing data, identifying trends, and presenting actionable insights.
+
+Each project is designed to strengthen my analytical thinking, problem-solving abilities, and technical skills while working with practical business scenarios. I enjoy exploring datasets, understanding the story behind the data, and converting complex information into clear and valuable business insights.
+
+To achieve this, I utilize industry-relevant tools and technologies, including:
+
+- Microsoft Excel
+- Power BI
+- Tableau
+- SQL
+- Python
+
+My goal is to continuously improve my expertise in data analytics, business intelligence, data cleaning, data exploration, dashboard development, reporting, and data visualization while building projects that demonstrate both technical proficiency and business understanding.
+
+
+This portfolio represents my ongoing learning journey and commitment to becoming a skilled Data Analyst. Every project contributes to expanding my knowledge, refining my analytical approach, and gaining hands-on experience with real-world data.
+
+### Connect With Me
+
+📧 **Email:** tusharsharma.officially@gmail.com
+🔗 **LinkedIn:** www.linkedin.com/in/heistushar
+
+I am always open to connecting with fellow data professionals, recruiters, hiring managers, and analytics enthusiasts. Whether you would like to discuss a project, share feedback, exchange ideas, or explore collaboration opportunities, I would be happy to connect.
+
