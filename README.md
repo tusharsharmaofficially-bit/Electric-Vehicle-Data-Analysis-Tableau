@@ -18,3 +18,14 @@ We developed an interactive Tableau dashboard containing four KPIs and five visu
 
 ## Client Requirements and Our Implementation
 ## Part A – KPI Requirements
+
+### 1. Total Vehicles
+
+Client requirement: Understand the overall EV population, including BEVs and PHEVs.
+
+Objective: Calculate the total number of unique electric vehicles.
+
+Our implementation: Created a KPI using:
+```
+COUNTD([DOL Vehicle ID])
+```
