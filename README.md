@@ -29,3 +29,55 @@ Our implementation: Created a KPI using:
 ```
 COUNTD([DOL Vehicle ID])
 ```
+This counts unique vehicle IDs and provides an overview of the total EV population.
+
+### 2. Average Electric Range
+
+Client requirement: Determine the average electric range of vehicles.
+
+Objective: Understand the average distance EVs can travel using electric power.
+
+Our implementation: Created a KPI using:
+```
+AVG([Electric Range])
+```
+This calculates the average electric range across the vehicle records.
+
+### 3. Total BEV Vehicles and Percentage
+
+Client requirement: Calculate the total number and percentage of Battery Electric Vehicles.
+
+Objective: Understand the contribution of fully electric vehicles to the overall EV population.
+
+Our implementation: Created two calculated fields:
+```
+COUNTD(
+IF [Electric Vehicle Type] =
+"Battery Electric Vehicle (BEV)"
+THEN [DOL Vehicle ID]
+END
+)
+```
+```
+[Total BEV Vehicles] / [Total Vehicles]
+```
+These calculate the unique BEV population and its percentage of total vehicles.
+
+### 4. Total PHEV Vehicles and Percentage
+
+Client requirement: Calculate the total number and percentage of Plug-in Hybrid Electric Vehicles.
+
+Objective: Understand the contribution of hybrid electric vehicles to the overall EV population.
+```
+Our implementation: Created two calculated fields:
+COUNTD(
+IF [Electric Vehicle Type] =
+"Plug-in Hybrid Electric Vehicle (PHEV)"
+THEN [DOL Vehicle ID]
+END
+)
+```
+```
+[Total PHEV Vehicles] / [Total Vehicles]
+```
+These calculate the unique PHEV population and its percentage of total vehicles.
