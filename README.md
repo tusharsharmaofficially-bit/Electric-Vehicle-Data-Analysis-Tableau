@@ -7,7 +7,7 @@ Project Title: Electric Vehicle Data Analysis
 Tool Used: Tableau
 Project Type: Data Analysis and Dashboard Development
 
-Project Description:
+### Project Description:
 
 The objective of this project is to analyse electric vehicle (EV) population data and understand EV adoption patterns across different manufacturers, models, states and model years.
 
@@ -15,3 +15,6 @@ The analysis covers two types of electric vehicles:
 - BEV (Battery Electric Vehicle): Runs entirely on electricity.
 - PHEV (Plug-in Hybrid Electric Vehicle): Uses both an electric battery and a conventional fuel engine.
 We developed an interactive Tableau dashboard containing four KPIs and five visualisations according to the client's requirements.
+
+## Client Requirements and Our Implementation
+## Part A – KPI Requirements
